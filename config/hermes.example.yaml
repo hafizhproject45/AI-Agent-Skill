@@ -1,0 +1,5 @@
+# Sanitized example only. Merge supported settings into your active config.
+# Provider/model/plugin settings are intentionally omitted.
+agent:
+  # 0 means no timeout for Hermes clarify prompts on supported surfaces.
+  clarify_timeout: 0
